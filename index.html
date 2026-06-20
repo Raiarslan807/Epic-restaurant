@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EPIC Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo">EPIC <span>Restaurant</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#reservation">Reservation</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+          <p class="eyebrow">Taste of Pakistan</p>
+          <h1>Authentic flavors, warm hospitality, and unforgettable dining.</h1>
+          <p class="hero-text">
+            Enjoy traditional Pakistani cuisine, fresh ingredients, and a cozy dining experience in Rawalpindi.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">Our Menu</p>
+            <h2>Popular Dishes</h2>
+          </div>
+          <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="starter">Starters</button>
+            <button class="filter-btn" data-filter="main">Main Course</button>
+            <button class="filter-btn" data-filter="dessert">Desserts</button>
+            <button class="filter-btn" data-filter="drink">Drinks</button>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-card" data-category="starter">
+              <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=900&q=80" alt="Samosa" />
+              <div>
+                <h3>Chicken Samosa</h3>
+                <p>Crispy pastry filled with spiced chicken and herbs.</p>
+                <span>Rs. 180</span>
+              </div>
+            </article>
+            <article class="menu-card" data-category="main">
+              <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=900&q=80" alt="Biryani" />
+              <div>
+                <h3>Chicken Biryani</h3>
+                <p>Fragrant basmati rice with tender chicken and aromatic spices.</p>
+                <span>Rs. 650</span>
+              </div>
+            </article>
+            <article class="menu-card" data-category="main">
+              <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="Karahi" />
+              <div>
+                <h3>Chicken Karahi</h3>
+                <p>Rich tomato-based curry with green chilies and fresh coriander.</p>
+                <span>Rs. 750</span>
+              </div>
+            </article>
+            <article class="menu-card" data-category="dessert">
+              <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=900&q=80" alt="Gulab Jamun" />
+              <div>
+                <h3>Gulab Jamun</h3>
+                <p>Soft milk dumplings soaked in rose-scented sugar syrup.</p>
+                <span>Rs. 150</span>
+              </div>
+            </article>
+            <article class="menu-card" data-category="drink">
+              <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=80" alt="Lassi" />
+              <div>
+                <h3>Sweet Lassi</h3>
+                <p>Refreshing yogurt drink with cardamom and a hint of sweetness.</p>
+                <span>Rs. 120</span>
+              </div>
+            </article>
+            <article class="menu-card" data-category="starter">
+              <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=80" alt="Chaat" />
+              <div>
+                <h3>Chaat Platter</h3>
+                <p>A spicy mix of chickpeas, yogurt, chutneys, and crunchy toppings.</p>
+                <span>Rs. 220</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="reservation-section" id="reservation">
+        <div class="container reservation-container">
+          <div>
+            <p class="eyebrow">Reservation</p>
+            <h2>Book Your Table</h2>
+            <p>
+              Reserve a cozy table for your next dinner, celebration, or business lunch.
+            </p>
+          </div>
+          <form id="reservation-form">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Email Address" required />
+            <input type="tel" placeholder="Phone Number" required />
+            <input type="date" required />
+            <select required>
+              <option value="">Select Time</option>
+              <option>6:00 PM</option>
+              <option>7:00 PM</option>
+              <option>8:00 PM</option>
+              <option>9:00 PM</option>
+            </select>
+            <select required>
+              <option value="">Guests</option>
+              <option>2 People</option>
+              <option>4 People</option>
+              <option>6 People</option>
+              <option>8+ People</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Confirm Reservation</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">Gallery</p>
+            <h2>Moments from Our Restaurant</h2>
+          </div>
+          <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Restaurant interior" />
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80" alt="Chef plating food" />
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=80" alt="Healthy food plate" />
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80" alt="Dinner table" />
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">About Us</p>
+            <h2>Serving unforgettable flavors since 1998</h2>
+            <p>
+              EPIC is a family-inspired restaurant dedicated to serving rich Pakistani flavors with fresh ingredients and heartfelt hospitality.
+            </p>
+            <p>
+              Our chefs blend traditional recipes with modern presentation to bring you a memorable dining experience in the heart of Rawalpindi.
+            </p>
+          </div>
+          <div class="about-highlight">
+            <h3>Why Guests Love Us</h3>
+            <ul>
+              <li>Locally sourced ingredients</li>
+              <li>Friendly and attentive staff</li>
+              <li>Elegant yet cozy ambiance</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Get in Touch</h2>
+            <p>Rawalpindi, Pakistan</p>
+            <p>Phone: +92 370-1794679</p>
+            <p>Email: arslanramzan807@gmail.com</p>
+          </div>
+          <form id="contact-form">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Email Address" required />
+            <textarea rows="5" placeholder="Write your message..." required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> EPIC Restaurant</p>
+        <p>Open daily: 11AM - 11PM</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
